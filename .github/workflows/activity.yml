@@ -1,0 +1,31 @@
+name: Update activity board
+
+on:
+  schedule:
+    - cron: '23 16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: activity-board
+
+jobs:
+  refresh:
+    if: github.repository == 'Corday-nkusky/Corday-nkusky' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read public counts and draw both themes
+        run: python3 scripts/activity.py
+      - name: Publish changed boards only
+        run: |
+          git add -- assets/activity-{,mobile-}{dark,light}.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh contribution board' -- assets/activity-{,mobile-}{dark,light}.svg
+          git push origin "HEAD:$GITHUB_REF"

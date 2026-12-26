@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="248" viewBox="0 0 1120 248" role="img" font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
+<title>近 16 周共贡献 137 次，活跃 32 天，单日最高 16 次</title>
+<desc>2026-09-06 至 2026-12-26。每列从周日开始。未翻开的格子是活跃日，数字表示周围八格中的活跃天数。</desc>
+<defs>
+<g id="tile"><rect x="0" y="0" width="16" height="16" fill="#808080"/><path d="M0 0H16l-2 2H2V14L0 16Z" fill="#ffffff"/><rect x="2" y="2" width="12" height="12" fill="#c0c0c0"/></g>
+<g id="open"><rect x="0" y="0" width="16" height="16" fill="#808080"/><rect x="1" y="1" width="15" height="15" fill="#c0c0c0"/></g>
+<!-- Digit artwork: eee555/Metasweeper 329eb23, see third_party/metasweeper/NOTICE.md and LICENSE -->
+<g id="n1"><use xlink:href="#open" x="0" y="0"/><path fill="#0000ff" fill-rule="evenodd" d="M8 3h2v1H8ZM7 4h3v1H7ZM6 5h4v1H6ZM5 6h5v1H5ZM7 7h3v1H7ZM7 8h3v1H7ZM7 9h3v1H7ZM7 10h3v1H7ZM5 11h7v1H5ZM5 12h7v1H5Z"/></g>
+<g id="n2"><use xlink:href="#open" x="0" y="0"/><path fill="#008000" fill-rule="evenodd" d="M4 3h8v1H4ZM3 4h10v1H3ZM3 5h3v1H3ZM10 5h3v1H10ZM10 6h3v1H10ZM8 7h4v1H8ZM6 8h5v1H6ZM4 9h5v1H4ZM3 10h4v1H3ZM3 11h10v1H3ZM3 12h10v1H3Z"/></g>
+<g id="n3"><use xlink:href="#open" x="0" y="0"/><path fill="#ff0000" fill-rule="evenodd" d="M3 3h9v1H3ZM3 4h10v1H3ZM10 5h3v1H10ZM10 6h3v1H10ZM6 7h6v1H6ZM6 8h6v1H6ZM10 9h3v1H10ZM10 10h3v1H10ZM3 11h10v1H3ZM3 12h9v1H3Z"/></g>
+<g id="n4"><use xlink:href="#open" x="0" y="0"/><path fill="#000080" fill-rule="evenodd" d="M5 3h3v1H5ZM9 3h3v1H9ZM5 4h3v1H5ZM9 4h3v1H9ZM4 5h3v1H4ZM9 5h3v1H9ZM4 6h3v1H4ZM9 6h3v1H9ZM3 7h10v1H3ZM3 8h10v1H3ZM9 9h3v1H9ZM9 10h3v1H9ZM9 11h3v1H9ZM9 12h3v1H9Z"/></g>
+<g id="n5"><use xlink:href="#open" x="0" y="0"/><path fill="#800000" fill-rule="evenodd" d="M3 3h10v1H3ZM3 4h10v1H3ZM3 5h3v1H3ZM3 6h3v1H3ZM3 7h9v1H3ZM3 8h10v1H3ZM10 9h3v1H10ZM10 10h3v1H10ZM3 11h10v1H3ZM3 12h9v1H3Z"/></g>
+<g id="n6"><use xlink:href="#open" x="0" y="0"/><path fill="#008080" fill-rule="evenodd" d="M4 3h8v1H4ZM3 4h9v1H3ZM3 5h3v1H3ZM3 6h3v1H3ZM3 7h9v1H3ZM3 8h10v1H3ZM3 9h3v1H3ZM10 9h3v1H10ZM3 10h3v1H3ZM10 10h3v1H10ZM3 11h10v1H3ZM4 12h8v1H4Z"/></g>
+<g id="n7"><use xlink:href="#open" x="0" y="0"/><path fill="#000000" fill-rule="evenodd" d="M3 3h10v1H3ZM3 4h10v1H3ZM10 5h3v1H10ZM10 6h3v1H10ZM9 7h3v1H9ZM9 8h3v1H9ZM8 9h3v1H8ZM8 10h3v1H8ZM7 11h3v1H7ZM7 12h3v1H7Z"/></g>
+<g id="n8"><use xlink:href="#open" x="0" y="0"/><path fill="#808080" fill-rule="evenodd" d="M4 3h8v1H4ZM3 4h10v1H3ZM3 5h3v1H3ZM10 5h3v1H10ZM3 6h3v1H3ZM10 6h3v1H10ZM4 7h8v1H4ZM4 8h8v1H4ZM3 9h3v1H3ZM10 9h3v1H10ZM3 10h3v1H3ZM10 10h3v1H10ZM3 11h10v1H3ZM4 12h8v1H4Z"/></g>
+</defs>
+<g>
+<rect x="0" y="0" width="536" height="248" fill="#808080"/><path d="M0 0H536l-5 5H5V243L0 248Z" fill="#ffffff"/><rect x="5" y="5" width="526" height="238" fill="#c0c0c0"/>
+<rect x="7" y="7" width="522" height="234" fill="#ffffff"/><path d="M7 7H529l-5 5H12V236L7 241Z" fill="#808080"/><rect x="12" y="12" width="512" height="224" fill="#848484"/>
+<g transform="translate(12 12) scale(2)">
+<use xlink:href="#open" x="0" y="0"/>
+<use xlink:href="#n1" x="0" y="16"/>
+<use xlink:href="#n1" x="0" y="32"/>
+<use xlink:href="#n2" x="0" y="48"/>
+<use xlink:href="#tile" x="0" y="64"/>
+<use xlink:href="#n1" x="0" y="80"/>
+<use xlink:href="#open" x="0" y="96"/>
+<use xlink:href="#open" x="16" y="0"/>
+<use xlink:href="#n1" x="16" y="16"/>
+<use xlink:href="#tile" x="16" y="32"/>
+<use xlink:href="#n2" x="16" y="48"/>
+<use xlink:href="#n1" x="16" y="64"/>
+<use xlink:href="#n1" x="16" y="80"/>
+<use xlink:href="#open" x="16" y="96"/>
+<use xlink:href="#open" x="32" y="0"/>
+<use xlink:href="#n1" x="32" y="16"/>
+<use xlink:href="#n1" x="32" y="32"/>
+<use xlink:href="#n1" x="32" y="48"/>
+<use xlink:href="#n1" x="32" y="64"/>
+<use xlink:href="#n1" x="32" y="80"/>
+<use xlink:href="#n1" x="32" y="96"/>
+<use xlink:href="#open" x="48" y="0"/>
+<use xlink:href="#open" x="48" y="16"/>
+<use xlink:href="#open" x="48" y="32"/>
+<use xlink:href="#open" x="48" y="48"/>
+<use xlink:href="#n1" x="48" y="64"/>
+<use xlink:href="#tile" x="48" y="80"/>
+<use xlink:href="#n1" x="48" y="96"/>
+<use xlink:href="#open" x="64" y="0"/>
+<use xlink:href="#open" x="64" y="16"/>
+<use xlink:href="#n1" x="64" y="32"/>
+<use xlink:href="#n1" x="64" y="48"/>
+<use xlink:href="#n2" x="64" y="64"/>
+<use xlink:href="#n2" x="64" y="80"/>
+<use xlink:href="#n2" x="64" y="96"/>
+<use xlink:href="#open" x="80" y="0"/>
+<use xlink:href="#n1" x="80" y="16"/>
+<use xlink:href="#n3" x="80" y="32"/>
+<use xlink:href="#tile" x="80" y="48"/>
+<use xlink:href="#n2" x="80" y="64"/>
+<use xlink:href="#n2" x="80" y="80"/>
+<use xlink:href="#tile" x="80" y="96"/>
+<use xlink:href="#open" x="96" y="0"/>
+<use xlink:href="#n2" x="96" y="16"/>
+<use xlink:href="#tile" x="96" y="32"/>
+<use xlink:href="#tile" x="96" y="48"/>
+<use xlink:href="#n4" x="96" y="64"/>
+<use xlink:href="#n4" x="96" y="80"/>
+<use xlink:href="#tile" x="96" y="96"/>
+<use xlink:href="#n1" x="112" y="0"/>
+<use xlink:href="#n4" x="112" y="16"/>
+<use xlink:href="#tile" x="112" y="32"/>
+<use xlink:href="#tile" x="112" y="48"/>
+<use xlink:href="#n4" x="112" y="64"/>
+<use xlink:href="#tile" x="112" y="80"/>
+<use xlink:href="#tile" x="112" y="96"/>
+<use xlink:href="#tile" x="128" y="0"/>
+<use xlink:href="#n4" x="128" y="16"/>
+<use xlink:href="#tile" x="128" y="32"/>
+<use xlink:href="#n4" x="128" y="48"/>
+<use xlink:href="#n3" x="128" y="64"/>
+<use xlink:href="#tile" x="128" y="80"/>
+<use xlink:href="#n4" x="128" y="96"/>
+<use xlink:href="#n3" x="144" y="0"/>
+<use xlink:href="#n6" x="144" y="16"/>
+<use xlink:href="#tile" x="144" y="32"/>
+<use xlink:href="#n5" x="144" y="48"/>
+<use xlink:href="#n4" x="144" y="64"/>
+<use xlink:href="#n5" x="144" y="80"/>
+<use xlink:href="#tile" x="144" y="96"/>
+<use xlink:href="#tile" x="160" y="0"/>
+<use xlink:href="#tile" x="160" y="16"/>
+<use xlink:href="#tile" x="160" y="32"/>
+<use xlink:href="#tile" x="160" y="48"/>
+<use xlink:href="#tile" x="160" y="64"/>
+<use xlink:href="#tile" x="160" y="80"/>
+<use xlink:href="#tile" x="160" y="96"/>
+<use xlink:href="#tile" x="176" y="0"/>
+<use xlink:href="#tile" x="176" y="16"/>
+<use xlink:href="#tile" x="176" y="32"/>
+<use xlink:href="#n7" x="176" y="48"/>
+<use xlink:href="#tile" x="176" y="64"/>
+<use xlink:href="#n4" x="176" y="80"/>
+<use xlink:href="#n2" x="176" y="96"/>
+<use xlink:href="#n4" x="192" y="0"/>
+<use xlink:href="#tile" x="192" y="16"/>
+<use xlink:href="#tile" x="192" y="32"/>
+<use xlink:href="#tile" x="192" y="48"/>
+<use xlink:href="#n2" x="192" y="64"/>
+<use xlink:href="#n1" x="192" y="80"/>
+<use xlink:href="#open" x="192" y="96"/>
+<use xlink:href="#n2" x="208" y="0"/>
+<use xlink:href="#tile" x="208" y="16"/>
+<use xlink:href="#n4" x="208" y="32"/>
+<use xlink:href="#n2" x="208" y="48"/>
+<use xlink:href="#n1" x="208" y="64"/>
+<use xlink:href="#open" x="208" y="80"/>
+<use xlink:href="#open" x="208" y="96"/>
+<use xlink:href="#n1" x="224" y="0"/>
+<use xlink:href="#n1" x="224" y="16"/>
+<use xlink:href="#n1" x="224" y="32"/>
+<use xlink:href="#open" x="224" y="48"/>
+<use xlink:href="#open" x="224" y="64"/>
+<use xlink:href="#open" x="224" y="80"/>
+<use xlink:href="#open" x="224" y="96"/>
+<use xlink:href="#open" x="240" y="0"/>
+<use xlink:href="#open" x="240" y="16"/>
+<use xlink:href="#open" x="240" y="32"/>
+<use xlink:href="#open" x="240" y="48"/>
+<use xlink:href="#open" x="240" y="64"/>
+<use xlink:href="#open" x="240" y="80"/>
+<use xlink:href="#open" x="240" y="96"/>
+</g></g>
+<g transform="translate(568 5)">
+<text x="0" y="34" font-size="28" font-weight="650" fill="#e6edf3">近 16 周</text>
+<text x="548" y="33" text-anchor="end" font-size="22" font-family="Consolas,monospace" fill="#b0b8c1">2026.09.06 – 2026.12.26</text>
+<text x="0" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#e6edf3">137</text>
+<text x="0" y="154" font-size="23" fill="#b0b8c1">贡献次数</text>
+<text x="198" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#e6edf3">32</text>
+<text x="198" y="154" font-size="23" fill="#b0b8c1">活跃天数</text>
+<text x="398" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#e6edf3">16</text>
+<text x="398" y="154" font-size="23" fill="#b0b8c1">单日最高</text>
+<g transform="translate(0 196) scale(2)"><use xlink:href="#tile" x="0" y="0"/></g>
+<text x="43" y="220" font-size="22" fill="#b0b8c1">活跃日</text>
+<g transform="translate(198 196) scale(2)"><use xlink:href="#n2" x="0" y="0"/></g>
+<text x="241" y="220" font-size="22" fill="#b0b8c1">相邻的 8 格里有 2 个活跃日</text>
+</g></svg>
