@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="248" viewBox="0 0 1120 248" role="img" font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
-<title>近 16 周共贡献 137 次，活跃 32 天，单日最高 16 次</title>
+<title>近 16 周共贡献 138 次，活跃 33 天，单日最高 16 次</title>
 <desc>2026-09-06 至 2026-12-26。每列从周日开始。未翻开的格子是活跃日，数字表示周围八格中的活跃天数。</desc>
 <defs>
 <g id="tile"><rect x="0" y="0" width="16" height="16" fill="#808080"/><path d="M0 0H16l-2 2H2V14L0 16Z" fill="#ffffff"/><rect x="2" y="2" width="12" height="12" fill="#c0c0c0"/></g>
@@ -121,22 +121,22 @@
 <use xlink:href="#n1" x="224" y="32"/>
 <use xlink:href="#open" x="224" y="48"/>
 <use xlink:href="#open" x="224" y="64"/>
-<use xlink:href="#open" x="224" y="80"/>
-<use xlink:href="#open" x="224" y="96"/>
+<use xlink:href="#n1" x="224" y="80"/>
+<use xlink:href="#n1" x="224" y="96"/>
 <use xlink:href="#open" x="240" y="0"/>
 <use xlink:href="#open" x="240" y="16"/>
 <use xlink:href="#open" x="240" y="32"/>
 <use xlink:href="#open" x="240" y="48"/>
 <use xlink:href="#open" x="240" y="64"/>
-<use xlink:href="#open" x="240" y="80"/>
-<use xlink:href="#open" x="240" y="96"/>
+<use xlink:href="#n1" x="240" y="80"/>
+<use xlink:href="#tile" x="240" y="96"/>
 </g></g>
 <g transform="translate(568 5)">
 <text x="0" y="34" font-size="28" font-weight="650" fill="#e6edf3">近 16 周</text>
 <text x="548" y="33" text-anchor="end" font-size="22" font-family="Consolas,monospace" fill="#b0b8c1">2026.09.06 – 2026.12.26</text>
-<text x="0" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#e6edf3">137</text>
+<text x="0" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#e6edf3">138</text>
 <text x="0" y="154" font-size="23" fill="#b0b8c1">贡献次数</text>
-<text x="198" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#e6edf3">32</text>
+<text x="198" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#e6edf3">33</text>
 <text x="198" y="154" font-size="23" fill="#b0b8c1">活跃天数</text>
 <text x="398" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#e6edf3">16</text>
 <text x="398" y="154" font-size="23" fill="#b0b8c1">单日最高</text>
