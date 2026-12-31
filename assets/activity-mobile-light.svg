@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="508" viewBox="0 0 560 508" role="img" font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
 <title>近 16 周共贡献 129 次，活跃 32 天，单日最高 16 次</title>
-<desc>2026-09-13 至 2026-12-30。每列从周日开始。未翻开的格子是活跃日，数字表示周围八格中的活跃天数。</desc>
+<desc>2026-09-13 至 2026-12-31。每列从周日开始。未翻开的格子是活跃日，数字表示周围八格中的活跃天数。</desc>
 <defs>
 <g id="tile"><rect x="0" y="0" width="16" height="16" fill="#808080"/><path d="M0 0H16l-2 2H2V14L0 16Z" fill="#ffffff"/><rect x="2" y="2" width="12" height="12" fill="#c0c0c0"/></g>
 <g id="open"><rect x="0" y="0" width="16" height="16" fill="#808080"/><rect x="1" y="1" width="15" height="15" fill="#c0c0c0"/></g>
@@ -127,10 +127,11 @@
 <use xlink:href="#open" x="240" y="16"/>
 <use xlink:href="#open" x="240" y="32"/>
 <use xlink:href="#open" x="240" y="48"/>
+<use xlink:href="#open" x="240" y="64"/>
 </g></g>
 <g transform="translate(6 267)">
 <text x="0" y="34" font-size="28" font-weight="650" fill="#1f2328">近 16 周</text>
-<text x="548" y="33" text-anchor="end" font-size="22" font-family="Consolas,monospace" fill="#505961">2026.09.13 – 2026.12.30</text>
+<text x="548" y="33" text-anchor="end" font-size="22" font-family="Consolas,monospace" fill="#505961">2026.09.13 – 2026.12.31</text>
 <text x="0" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#1f2328">129</text>
 <text x="0" y="154" font-size="23" fill="#505961">贡献次数</text>
 <text x="198" y="115" font-size="58" font-family="Consolas,monospace" font-weight="700" fill="#1f2328">32</text>
